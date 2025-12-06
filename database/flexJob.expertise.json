@@ -1,0 +1,175 @@
+[{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2da"
+  },
+  "technology": "JavaScript",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2db"
+  },
+  "technology": "Python",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2dc"
+  },
+  "technology": "Java",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2dd"
+  },
+  "technology": "C",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2de"
+  },
+  "technology": "C++",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2df"
+  },
+  "technology": "C#",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e0"
+  },
+  "technology": "Swift",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e1"
+  },
+  "technology": "Ruby",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e4"
+  },
+  "technology": "Rust",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e5"
+  },
+  "technology": "TypeScript",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e6"
+  },
+  "technology": "Kotlin",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e7"
+  },
+  "technology": "Perl",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e8"
+  },
+  "technology": "Scala",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e9"
+  },
+  "technology": "HTML",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2ea"
+  },
+  "technology": "CSS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2eb"
+  },
+  "technology": "SQL",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2ec"
+  },
+  "technology": "Assembly",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2ed"
+  },
+  "technology": "R",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2ee"
+  },
+  "technology": "Lua",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2ef"
+  },
+  "technology": "Haskell",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2f0"
+  },
+  "technology": "Objective-C",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2f1"
+  },
+  "technology": "Dart",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2f2"
+  },
+  "technology": "MATLAB",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e2"
+  },
+  "technology": "PHP",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e8335f38fad95b47bfb2e3"
+  },
+  "technology": "Go",
+  "__v": 0
+}]

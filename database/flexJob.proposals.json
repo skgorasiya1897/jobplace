@@ -1,0 +1,125 @@
+[{
+  "_id": {
+    "$oid": "66127263eeb51c41002cd123"
+  },
+  "postId": {
+    "$oid": "660fbe93dba26d8745c5d007"
+  },
+  "userId": {
+    "$oid": "65ec38f9b381f47670722985"
+  },
+  "description": "i want money",
+  "bidAmount": 2000,
+  "paymentStatus": true,
+  "__v": 0,
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "66127276eeb51c41002cd166"
+  },
+  "postId": {
+    "$oid": "660a628b84499ec35342a676"
+  },
+  "userId": {
+    "$oid": "65ec38f9b381f47670722985"
+  },
+  "description": "i want other money",
+  "bidAmount": 212,
+  "paymentStatus": true,
+  "__v": 0,
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "661272bdeeb51c41002cd1c3"
+  },
+  "postId": {
+    "$oid": "660a628b84499ec35342a676"
+  },
+  "userId": {
+    "$oid": "65eec3d5c70c4bcbb57a2d31"
+  },
+  "description": "i want this job",
+  "bidAmount": 565,
+  "paymentStatus": true,
+  "__v": 0,
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "6612bf38e4b3f93125f84521"
+  },
+  "postId": {
+    "$oid": "65fe50c5d112703e0f0e9a0c"
+  },
+  "userId": {
+    "$oid": "6612bee1e4b3f93125f84419"
+  },
+  "description": "first time apply",
+  "bidAmount": 123,
+  "paymentStatus": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6613691921b07621d91fc05f"
+  },
+  "postId": {
+    "$oid": "660fbe4fdba26d8745c5cfb0"
+  },
+  "userId": {
+    "$oid": "65ec38f9b381f47670722985"
+  },
+  "description": "job",
+  "bidAmount": 60000,
+  "paymentStatus": false,
+  "__v": 0,
+  "status": "rejected"
+},
+{
+  "_id": {
+    "$oid": "6613694521b07621d91fc0bc"
+  },
+  "postId": {
+    "$oid": "65fdb3bb55794dfcaff94aa5"
+  },
+  "userId": {
+    "$oid": "65ec38f9b381f47670722985"
+  },
+  "description": "job",
+  "bidAmount": 25000,
+  "paymentStatus": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66136a9621b07621d91fc28f"
+  },
+  "postId": {
+    "$oid": "66136a2821b07621d91fc193"
+  },
+  "userId": {
+    "$oid": "65ec38f9b381f47670722985"
+  },
+  "description": "job",
+  "bidAmount": 60000,
+  "paymentStatus": true,
+  "__v": 0,
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "6613ae5321b07621d91fca6b"
+  },
+  "postId": {
+    "$oid": "66136a7421b07621d91fc1ec"
+  },
+  "userId": {
+    "$oid": "65ec38f9b381f47670722985"
+  },
+  "description": "qwe",
+  "bidAmount": 123,
+  "paymentStatus": false,
+  "__v": 0
+}]

@@ -1,0 +1,260 @@
+[{
+  "_id": {
+    "$oid": "66126dd6a4a86a0a6b482781"
+  },
+  "userId": {
+    "$oid": "65e85d5f753ecad63c270d52"
+  },
+  "data": {
+    "message": "ruchi Make Proposal on Your post.",
+    "userId": "65ec38f9b381f47670722985"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-07T09:56:38.392Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-07T09:56:38.392Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66127263eeb51c41002cd126"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "ruchi Make Proposal on Your post.",
+    "userId": "65ec38f9b381f47670722985"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-07T10:16:03.653Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-07T10:16:03.653Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66127276eeb51c41002cd169"
+  },
+  "userId": {
+    "$oid": "65e85d5f753ecad63c270d52"
+  },
+  "data": {
+    "message": "ruchi Make Proposal on Your post.",
+    "userId": "65ec38f9b381f47670722985"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-07T10:16:22.083Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-07T10:16:22.083Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "661272bdeeb51c41002cd1c6"
+  },
+  "userId": {
+    "$oid": "65e85d5f753ecad63c270d52"
+  },
+  "data": {
+    "message": "bansi Make Proposal on Your post.",
+    "userId": "65eec3d5c70c4bcbb57a2d31"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-07T10:17:33.504Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-07T10:17:33.504Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6612bf38e4b3f93125f84524"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "data": {
+    "message": "dharm Make Proposal on Your post.",
+    "userId": "6612bee1e4b3f93125f84419"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-07T15:43:52.300Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-07T15:43:52.300Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6613691921b07621d91fc062"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "ruchi Make Proposal on Your post.",
+    "userId": "65ec38f9b381f47670722985"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T03:48:41.191Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T03:48:41.191Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6613694521b07621d91fc0bf"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "data": {
+    "message": "ruchi Make Proposal on Your post.",
+    "userId": "65ec38f9b381f47670722985"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T03:49:25.104Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T03:49:25.104Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66136a9621b07621d91fc292"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "ruchi Make Proposal on Your post.",
+    "userId": "65ec38f9b381f47670722985"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T03:55:02.572Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T03:55:02.572Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66136d8421b07621d91fc4d4"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "priya Liked Your Post.",
+    "userId": "65e85dbf753ecad63c270d55"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T04:07:32.520Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T04:07:32.520Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66136d9721b07621d91fc4dc"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "priya Liked Your Post.",
+    "userId": "65e85dbf753ecad63c270d55"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T04:07:51.933Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T04:07:51.933Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66136d9a21b07621d91fc4e4"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "priya Liked Your Post.",
+    "userId": "65e85dbf753ecad63c270d55"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T04:07:54.844Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T04:07:54.844Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6613ae2921b07621d91fca2e"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "priya Liked Your Post.",
+    "userId": "65e85dbf753ecad63c270d55"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T08:43:21.231Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T08:43:21.231Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6613ae5321b07621d91fca6e"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "data": {
+    "message": "ruchi Make Proposal on Your post.",
+    "userId": "65ec38f9b381f47670722985"
+  },
+  "isRead": "false",
+  "createdAt": {
+    "$date": "2024-04-08T08:44:03.938Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T08:44:03.938Z"
+  },
+  "__v": 0
+}]

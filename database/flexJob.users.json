@@ -1,0 +1,517 @@
+[{
+  "_id": {
+    "$oid": "65e85d5f753ecad63c270d52"
+  },
+  "type": "employer",
+  "firstName": "bansi",
+  "lastName": "patel",
+  "email": "bansi08@gmail.com",
+  "password": "$2b$10$X94Ek8kIn9RyvlseqdyV/eznHjvLvdq7/txEwz0f2ExiDWRjAOmVy",
+  "mobile": "8200454005",
+  "expertise": [
+    "65e8335f38fad95b47bfb2db",
+    "65e8335f38fad95b47bfb2dc",
+    "65e8335f38fad95b47bfb2dd",
+    "65e8335f38fad95b47bfb2de",
+    "65e8335f38fad95b47bfb2e5",
+    "65e8335f38fad95b47bfb2f1",
+    "65e8335f38fad95b47bfb2e2",
+    "65e8335f38fad95b47bfb2e6"
+  ],
+  "title": "Microsoft",
+  "description": "A company description is an overview or summary of a business. It's an important part of a business plan that often briefly describes an organization's history, location, mission statement, management personnel and, when appropriate, legal structure. Whether you're writing the company description for the biography of your organization's website and social media pages or seeking support from investors, an interesting business description is helpful for promoting your business.",
+  "workHistory": [
+    "2 years in future way",
+    "2 year in google",
+    "1 year in facebook"
+  ],
+  "location": "150 151 blue point surat",
+  "savedJob": [
+    "660a628b84499ec35342a676",
+    "65fdb5d555794dfcaff94d9e"
+  ],
+  "rate": 1234,
+  "img": "/img/user21712308900662.png",
+  "__v": 16,
+  "userBlock": false
+},
+{
+  "_id": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "type": "employer",
+  "firstName": "priya",
+  "lastName": "patel",
+  "email": "priya10@gmail.com",
+  "password": "$2b$10$JMrzWA8VTN1pQM9OnsST1u5FZ8G.MlKuryoTcPFA0An.n1Jlzjn9O",
+  "mobile": "8200454005",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2e1",
+    "65e8335f38fad95b47bfb2e4",
+    "65e8335f38fad95b47bfb2e5",
+    "65e8335f38fad95b47bfb2f0",
+    "65e8335f38fad95b47bfb2db",
+    "65e8335f38fad95b47bfb2dd",
+    "65e8335f38fad95b47bfb2dc"
+  ],
+  "title": "Dev-Tech",
+  "description": "A business description is most relevant when starting a company but is often effective when maintained regularly as a business grows. Depending on the complexity of your business plan, it may be a brief paragraph or several pages long. When writing a business description, it's important to consider your target audience. Here are some intended audiences you might want to attract when creating an engaging description of your organization",
+  "workHistory": [
+    "1 year in google"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 123,
+  "img": "/img/priya1712308770588.png",
+  "__v": 2,
+  "userBlock": false
+},
+{
+  "_id": {
+    "$oid": "65e85dfe753ecad63c270d58"
+  },
+  "type": "employer",
+  "firstName": "nisha",
+  "lastName": "shah",
+  "email": "nisha@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "7200464075",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2de",
+    "65e8335f38fad95b47bfb2eb",
+    "65e8335f38fad95b47bfb2ea",
+    "65e8335f38fad95b47bfb2f1"
+  ],
+  "title": "logic-tech",
+  "description": "Strategic planning is essential for any organization that wants to stay competitive and successful in this day and age. By utilizing the right tools and approaches, an effective strategy can help you manage issues such as cost reduction, resource optimization and process improvement.",
+  "workHistory": [],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 123,
+  "img": "/avtar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e85e44753ecad63c270d5b"
+  },
+  "type": "employer",
+  "firstName": "ram",
+  "lastName": "patel",
+  "email": "ram00@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "7200474076",
+  "expertise": [],
+  "title": "info-tech",
+  "description": "Research and development (R&D) is the process of creating new products, services, or processes. It involves a systematic investigation and experimentation with the aim of discovering new knowledge or improving existing products and processes. R&D can be conducted in-house by a company’s own staff or outsourced to external experts.",
+  "workHistory": [],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 123,
+  "img": "/avtar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e85ef6753ecad63c270d6d"
+  },
+  "type": "employer",
+  "firstName": "siya",
+  "lastName": "patel",
+  "email": "siya@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "7200474076",
+  "expertise": [],
+  "title": "info",
+  "description": "Look no further than the team of professionals at IT Solutions Ltd. We specialize in cutting-edge technology that allows us to create custom websites tailored specifically to your needs. With our advanced SEO and mobile friendly platforms, your business will have the perfect web presence!qwtdycvbhdhhd",
+  "workHistory": [],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 123,
+  "img": "/avtar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e85f6f753ecad63c270d74"
+  },
+  "type": "employer",
+  "firstName": "shivu",
+  "lastName": "shah",
+  "email": "shivu89@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "7200474076",
+  "expertise": [],
+  "title": "ekanstech",
+  "description": "We specialize in developing custom web applications, e-commerce websites, mobile apps, and other IT related services. Our team is well versed in the latest technologies including React JS, Node JS, Next JS, Golang, Blockchain, HTML5, CSS3, JavaScript, PHP, MySQL, AJAX and more.",
+  "workHistory": [],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 123,
+  "img": "/avtar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e85fce753ecad63c270d77"
+  },
+  "type": "employer",
+  "firstName": "rudra",
+  "lastName": "patel",
+  "email": "rudra55@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "9900474076",
+  "expertise": [],
+  "title": "rejoices",
+  "description": "We focus on creating customer delight. We believe in making long-term partnerships with our clients. We work for our clients and measure our success by your success.",
+  "workHistory": [],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 123,
+  "img": "/avtar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65e85ff5753ecad63c270d7a"
+  },
+  "type": "employer",
+  "firstName": "bansi",
+  "lastName": "patel",
+  "email": "bansi20@gmail.com",
+  "password": "undefined",
+  "mobile": "9900474076",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2dc",
+    "65e8335f38fad95b47bfb2de",
+    "65e8335f38fad95b47bfb2e0",
+    "65e8335f38fad95b47bfb2e5"
+  ],
+  "title": "div",
+  "description": "“Wonderful and Creative Team ! Highly appreciate and recommend to everyone about the service ! Received much satisfaction and quick response from the Team !”qwtdycvbhdhhd",
+  "workHistory": [],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 123,
+  "img": "/img/bansi1712312478230.png",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65eac5e37a325ae4dd2b966a"
+  },
+  "type": "employer",
+  "firstName": "kartik",
+  "lastName": "bhuva",
+  "email": "kartik17@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "Code Wala",
+  "description": "Establishing the right visual connection with your customers and users by creating eye-catching and memorable designs as well as meaningful user experience.qwtdycvbhdhhd",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [
+    "sdd",
+    "sff",
+    "65e839a88e5dc0b60fd97ba6"
+  ],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "65eb35fdc8b118f14ef0cbda"
+  },
+  "type": "employer",
+  "firstName": "raj",
+  "lastName": "patel",
+  "email": "raj20@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "Future Way",
+  "description": "We specialize in creating visual identities for products and brands. Whether it’s a birth or an evolution, we will put our industry expertise and passion for creativity to work for your project.",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65ec1b76106ddc2acb4a35ef"
+  },
+  "type": "employer",
+  "firstName": "rudra",
+  "lastName": "patel",
+  "email": "rudra22@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "EEC",
+  "description": "Discover the limitless potential of your business through our advanced IT solutions. Our expert team harnesses cutting-edge technology to deliver tailored solutions that fuel growth, enhance efficiency, and elevate your competitive edge. Explore the endless possibilities for success with our innovative and SEO-optimized IT servicesqwtdycvbhdhhd",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65ec38f9b381f47670722985"
+  },
+  "type": "candidate",
+  "firstName": "ruchi",
+  "lastName": "patel",
+  "email": "ruchi20@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2db",
+    "65e8335f38fad95b47bfb2dc",
+    "65e8335f38fad95b47bfb2f1"
+  ],
+  "title": "Wipro",
+  "description": "Embark on a transformative journey with Rejoicehub, where the future is powered by Artificial Intelligence and Machine Learning (AI ML). In a world driven by data, AI ML is the cornerstone of innovation, propelling businesses to new heights. Stay ahead in the competitive landscape as we harness the potential of AI ML to optimize operations, enhance decision-making, and unlock unparalleled growth opportunities. our expert team is committed to tailoring AI ML solutions to your business needs, ensuring a seamless integration that propels your success. embrace the future of business with Rejoicehub, where AI ML isn't just a service – it's a strategic advantage for your organization.",
+  "workHistory": [
+    "1 year in google ",
+    "2 year in facebook"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "__v": 0,
+  "userBlock": false
+},
+{
+  "_id": {
+    "$oid": "65eec3d5c70c4bcbb57a2d31"
+  },
+  "type": "candidate",
+  "firstName": "bansi",
+  "lastName": "patel",
+  "email": "pbansi20@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "HCL Technologies",
+  "description": "Unlock the full potential of your projects with our expert Open Source Deployment Services. We specialize in effortlessly integrating cutting-edge open source tools into your workflow, ensuring enhanced performance and innovation. Discover a world of possibilities and elevate your operations with our tailored deployment solutions.qwtdycvbhdhhd",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65ef34a0cd8d350551ae6739"
+  },
+  "type": "employer",
+  "firstName": "nidhi",
+  "lastName": "tulsyan",
+  "email": "nidhi@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "Oracle",
+  "description": "qwtdycvbhdhhd",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65efc90357cc35dfce8ccef7"
+  },
+  "type": "candidate",
+  "firstName": "bansi",
+  "lastName": "abc",
+  "email": "user1@gmail.com",
+  "password": "undefined",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "Cognizant",
+  "description": "We strongly believe in a customer-focused work environment and strive to develop long-term relationships with all of our clients.",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 8,
+  "img": "/img/bansi1712312559377.png",
+  "__v": 0,
+  "userBlock": false
+},
+{
+  "_id": {
+    "$oid": "65efcaef57cc35dfce8ccf0f"
+  },
+  "type": "candidate",
+  "firstName": "name",
+  "lastName": "abc",
+  "email": "name@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "Tech Mahindra",
+  "description": "Lightning-Fast Tech Support, Guaranteed\nAs a midsize software development company, we combine the best of both worlds. We have the focus and speed of the small IT outsourcing companies along with the scalability and expertise of the big ones.\n\nqwtdycvbhdhhd",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fa9ec7a427b0f698af9d87"
+  },
+  "type": "candidate",
+  "firstName": "riya",
+  "lastName": "patel",
+  "email": "riya11@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "Sonata Software",
+  "description": "qwtdycvbhdhhd",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [
+    "sdd",
+    "sff"
+  ],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "userBlock": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fd0ab124ecf85c96a1e65c"
+  },
+  "type": "employer",
+  "firstName": "rudra",
+  "lastName": "patel",
+  "email": "rudra19@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "mobile": "1234567890",
+  "expertise": [],
+  "title": "qwertyuiop",
+  "description": "qwtdycvbhdhhd",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "fdfgdf",
+  "savedJob": [
+    "sdd",
+    "sff"
+  ],
+  "rate": 8,
+  "img": "/avatar.jpg",
+  "userBlock": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "type": "employer",
+  "firstName": "Nisha",
+  "lastName": "shah",
+  "email": "nisha30@gmail.com",
+  "password": "undefined",
+  "mobile": "1234567890",
+  "expertise": [
+    "65e8335f38fad95b47bfb2db",
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2e1",
+    "65e8335f38fad95b47bfb2e5",
+    "65e8335f38fad95b47bfb2ec"
+  ],
+  "title": "Loopbots Technology",
+  "description": "Dart is an open-source general-purpose programming language developed by Google. It supports application development on both the client and server side. However, it is widely used for the development of Android apps, iOS apps, IoT(Internet of Things), and web applications using the Flutter Framework.",
+  "workHistory": [
+    "fdfdfdf",
+    "fdfdffdff"
+  ],
+  "location": "122-123 sarthana surat",
+  "savedJob": [
+    "65fd5bdf67f1e3fc289fba03",
+    "65fd250afc8afd3f0505d652",
+    "65fe3e01d112703e0f0e92ad",
+    "65fe50c5d112703e0f0e9a0c"
+  ],
+  "rate": 8,
+  "img": "/img/Nisha1712309103192.png",
+  "userBlock": false,
+  "__v": 8
+},
+{
+  "_id": {
+    "$oid": "660a601884499ec35342a580"
+  },
+  "type": "candidate",
+  "firstName": "user3",
+  "lastName": "patel",
+  "email": "user3@gmail.com",
+  "password": "$2b$10$ZWzLcTxi1zIg0/J4QFDnveTJbSF/nRNLXD1bkMOaIDFumz5Hmv0be",
+  "expertise": [],
+  "workHistory": [],
+  "savedJob": [],
+  "img": "/avatar.jpg",
+  "userBlock": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6612bee1e4b3f93125f84419"
+  },
+  "type": "candidate",
+  "firstName": "dharm",
+  "lastName": "gabani",
+  "email": "dharmgabani0@gmail.com",
+  "password": "$2b$10$pAy.TUOJBSiNVa8HW3tdrO0DSxCrZFqrc5o.IMSjjoHlht6nZ.usG",
+  "expertise": [],
+  "workHistory": [],
+  "savedJob": [],
+  "img": "/avatar.jpg",
+  "userBlock": false,
+  "__v": 0
+}]

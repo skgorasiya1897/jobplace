@@ -1,0 +1,438 @@
+[{
+  "_id": {
+    "$oid": "65eec9e5c70c4bcbb57a2d62"
+  },
+  "userId": {
+    "$oid": "65eec3d5c70c4bcbb57a2d31"
+  },
+  "description": "Components are independent and reusable bits of code. They serve the same purpose as JavaScript functions, but work in isolation and return HTML. Components come in two types, Class components and Function components, in this tutorial we will concentrate on Function components.",
+  "title": "create website in react.js",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2dc",
+    "65e8335f38fad95b47bfb2db"
+  ],
+  "budget": 6000000,
+  "likeBy": [
+    "65e8333a38fad95b47bfb2cd"
+  ],
+  "createdAt": {
+    "$date": "2024-03-11T09:07:49.666Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-07T10:27:43.390Z"
+  },
+  "__v": 13
+},
+{
+  "_id": {
+    "$oid": "65eec9e9c70c4bcbb57a2d65"
+  },
+  "userId": {
+    "$oid": "65eec3d5c70c4bcbb57a2d31"
+  },
+  "description": "Components are independent and reusable bits of code. They serve the same purpose as JavaScript functions, but work in isolation and return HTML. Components come in two types, Class components and Function components, in this tutorial we will concentrate on Function components.",
+  "title": "create website in react.js",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2e9",
+    "65e8335f38fad95b47bfb2ea"
+  ],
+  "budget": 60000,
+  "likeBy": [
+    "65e8333a38fad95b47bfb2cd"
+  ],
+  "createdAt": {
+    "$date": "2024-03-11T09:07:53.866Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-13T12:36:58.620Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "65eecb96c70c4bcbb57a2e33"
+  },
+  "userId": {
+    "$oid": "65eec3d5c70c4bcbb57a2d31"
+  },
+  "description": "Components are independent and reusable bits of code. They serve the same purpose as JavaScript functions, but work in isolation and return HTML. Components come in two types, Class components and Function components, in this tutorial we will concentrate on Function components.",
+  "title": "create website in react.js",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2e9",
+    "65e8335f38fad95b47bfb2ea"
+  ],
+  "budget": 60000,
+  "likeBy": [
+    "65efcaef57cc35dfce8ccf0f"
+  ],
+  "createdAt": {
+    "$date": "2024-03-11T09:15:02.011Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-18T06:35:55.903Z"
+  },
+  "__v": 9
+},
+{
+  "_id": {
+    "$oid": "65fd250afc8afd3f0505d652"
+  },
+  "userId": {
+    "$oid": "65efc90357cc35dfce8ccef7"
+  },
+  "description": "PHP is a general-purpose scripting language geared towards web development. It was originally created by Danish-Canadian programmer Rasmus Lerdorf in 1993 and released in 1995. The PHP reference implementation is now produced by the PHP Group.",
+  "title": "create website using PHP",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2e2"
+  ],
+  "budget": 60000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-03-22T06:28:26.983Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-23T02:41:31.835Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "65fd5bdf67f1e3fc289fba03"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "description": "Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented and functional programming.",
+  "title": "create website using python",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2db"
+  ],
+  "budget": 45000,
+  "likeBy": [
+    "65fd1fabfc8afd3f0505d567"
+  ],
+  "createdAt": {
+    "$date": "2024-03-22T10:22:23.022Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-22T10:22:33.081Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "65fd8780f05c2b8b6d407cad"
+  },
+  "userId": {
+    "$oid": "65efc90357cc35dfce8ccef7"
+  },
+  "description": "React is a free and open-source front-end JavaScript library for building user interfaces based on components. It is maintained by Meta and a community of individual developers and companies. React can be used to develop single-page, mobile, or server-rendered applications with frameworks like Next.js.",
+  "title": "create website using react.js",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2e9",
+    "65e8335f38fad95b47bfb2ea"
+  ],
+  "budget": 65000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-03-22T13:28:32.793Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-22T13:28:32.793Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fd8850f05c2b8b6d407db0"
+  },
+  "userId": {
+    "$oid": "65efc90357cc35dfce8ccef7"
+  },
+  "description": "React is a free and open-source front-end JavaScript library for building user interfaces based on components. It is maintained by Meta and a community of individual developers and companies. React can be used to develop single-page, mobile, or server-rendered applications with frameworks like Next.js.",
+  "title": "create website using node.js",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da"
+  ],
+  "budget": 50000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-03-22T13:32:00.658Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-22T13:32:00.658Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fdb3bb55794dfcaff94aa5"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "description": "JavaScript, often abbreviated as JS, is a programming language and core technology of the Web, alongside HTML and CSS. 99% of websites use JavaScript on the client side for webpage behavior. Web browsers have a dedicated JavaScript engine that executes the client code",
+  "title": "create website using javascript",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da"
+  ],
+  "budget": 30000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-03-22T16:37:15.441Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-22T16:37:15.441Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fdb58e55794dfcaff94d59"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "description": "Dart is an open-source general-purpose programming language developed by Google. It supports application development in both client and server-side. But it is widely used for the development of android apps, iOS apps, IoT(Internet of Things), and web applications using the Flutter Framework.",
+  "title": "create application using dart",
+  "expertise": [
+    "65e8335f38fad95b47bfb2f1",
+    "65e8335f38fad95b47bfb2de",
+    "65e8335f38fad95b47bfb2db"
+  ],
+  "budget": 80000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-03-22T16:45:02.624Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-22T16:45:02.624Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fdb5d555794dfcaff94d9e"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "description": "HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser. It defines the content and structure of web content. It is often assisted by technologies such as Cascading Style Sheets and scripting languages such as JavaScript",
+  "title": "create website using html,css",
+  "expertise": [
+    "65e8335f38fad95b47bfb2ea",
+    "65e8335f38fad95b47bfb2e9"
+  ],
+  "budget": 15000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-03-22T16:46:13.288Z"
+  },
+  "updatedAt": {
+    "$date": "2024-03-22T16:46:13.288Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "65fe3e01d112703e0f0e92ad"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "description": "PHP is a general-purpose scripting language geared towards web development. It was originally created by Danish-Canadian programmer Rasmus Lerdorf in 1993 and released in 1995. The PHP reference implementation is now produced by the PHP Group.",
+  "title": "create website using PHP,CSS",
+  "expertise": [
+    "65e8335f38fad95b47bfb2ea",
+    "65e8335f38fad95b47bfb2e2",
+    "65e8335f38fad95b47bfb2eb"
+  ],
+  "budget": 40000,
+  "likeBy": [
+    "65e85d5f753ecad63c270d52"
+  ],
+  "createdAt": {
+    "$date": "2024-03-23T02:27:13.314Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-04T12:09:31.216Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "65fe50c5d112703e0f0e9a0c"
+  },
+  "userId": {
+    "$oid": "65fd1fabfc8afd3f0505d567"
+  },
+  "description": "Node.js is a cross-platform, open-source JavaScript runtime environment that can run on Windows, Linux, Unix, macOS, and more. Node.js runs on the V8 JavaScript engine, and executes JavaScript code outside a web browser. Node.js lets developers use JavaScript to write command line tools and for server-side scripting",
+  "title": "create website using node.js",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da"
+  ],
+  "budget": 60000,
+  "likeBy": [
+    "65e85d5f753ecad63c270d52"
+  ],
+  "createdAt": {
+    "$date": "2024-03-23T03:47:17.673Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-04T07:06:31.630Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "660a628b84499ec35342a676"
+  },
+  "userId": {
+    "$oid": "65e85d5f753ecad63c270d52"
+  },
+  "description": "PHP is a general-purpose scripting language geared towards web development. It was originally created by Danish-Canadian programmer Rasmus Lerdorf in 1993 and released in 1995. The PHP reference implementation is now produced by the PHP Group.",
+  "title": "create website using PHP",
+  "expertise": [
+    "65e8335f38fad95b47bfb2e2"
+  ],
+  "budget": 35000,
+  "likeBy": [
+    "65e85d5f753ecad63c270d52"
+  ],
+  "createdAt": {
+    "$date": "2024-04-01T07:30:19.922Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-06T10:43:55.582Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "660fbe4fdba26d8745c5cfb0"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "description": "Java is a high-level, class-based, object-oriented programming language that is designed to have as few implementation dependencies as possible.",
+  "title": "create website using java",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2dc",
+    "65e8335f38fad95b47bfb2de",
+    "65e8335f38fad95b47bfb2e9",
+    "65e8335f38fad95b47bfb2ea"
+  ],
+  "budget": 80000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-04-05T09:03:11.467Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-05T09:03:11.467Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "660fbe93dba26d8745c5d007"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "description": "Dart is an open-source general-purpose programming language developed by Google. It supports application development on both the client and server side. However, it is widely used for the development of Android apps, iOS apps, IoT(Internet of Things), and web applications using the Flutter Framework.",
+  "title": "create food  application",
+  "expertise": [
+    "65e8335f38fad95b47bfb2f1",
+    "65e8335f38fad95b47bfb2de",
+    "65e8335f38fad95b47bfb2dd",
+    "65e8335f38fad95b47bfb2da"
+  ],
+  "budget": 50000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-04-05T09:04:19.102Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-06T10:41:47.567Z"
+  },
+  "__v": 4
+},
+{
+  "_id": {
+    "$oid": "66136a2821b07621d91fc193"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "description": "Create a dynamic online platform for shoes enthusiasts with our website-making project. Our goal is to craft an engaging, user-friendly interface where visitors can seamlessly explore a wide range of footwear options. From trendy sneakers to elegant boots, the site will showcase diverse styles to cater to various tastes. Implementing intuitive navigation and robust search functionality, users can easily find their desired shoes. Incorporate features like detailed product descriptions, high-quality images, and customer reviews to aid purchasing decisions. Prioritize mobile responsiveness for on-the-go shopping convenience. With a sleek design and efficient backend management, this website will elevate the online shopping experience for shoe enthusiasts.\n\n\n\n\n\n\n",
+  "title": "create website of shoes",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2ea",
+    "65e8335f38fad95b47bfb2e9"
+  ],
+  "budget": 70000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-04-08T03:53:12.539Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T03:53:12.539Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66136a7421b07621d91fc1ec"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "description": "React is a free and open-source front-end JavaScript library for building user interfaces based on components. It is maintained by Meta and a community of individual developers and companies. React can be used to develop single-page, mobile, or server-rendered applications with frameworks like Next.js.",
+  "title": "create website for e-commerce",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da",
+    "65e8335f38fad95b47bfb2ea",
+    "65e8335f38fad95b47bfb2e9"
+  ],
+  "budget": 50000,
+  "likeBy": [
+    "65e85dbf753ecad63c270d55"
+  ],
+  "createdAt": {
+    "$date": "2024-04-08T03:54:29.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T08:43:21.231Z"
+  },
+  "__v": 7
+},
+{
+  "_id": {
+    "$oid": "6613af4f21b07621d91fcbc8"
+  },
+  "userId": {
+    "$oid": "65e85dbf753ecad63c270d55"
+  },
+  "description": "i need this job for javscript",
+  "title": "javascript",
+  "expertise": [
+    "65e8335f38fad95b47bfb2da"
+  ],
+  "budget": 5000,
+  "likeBy": [],
+  "createdAt": {
+    "$date": "2024-04-08T08:48:15.709Z"
+  },
+  "updatedAt": {
+    "$date": "2024-04-08T08:48:15.709Z"
+  },
+  "__v": 0
+}]
